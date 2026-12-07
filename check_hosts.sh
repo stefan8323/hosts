@@ -8,3 +8,4 @@ check_ip() {
 cat /etc/hosts | while read ip nume rest; do
     check_ip "$nume" "$ip" 8.8.8.8
 done
+echo "Edi"
